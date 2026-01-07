@@ -1,0 +1,3 @@
+DO THIS COMMAND
+
+docker run -d --name=webtop -e PUID=1000 -e PGID=1000 -p 3000:3000 ghcr.io/linuxserver/webtop
